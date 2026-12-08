@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/raw/
+*.db
+*.log
+data/processed/error_log.txt
+data/processed/mystery_books_clean_prev.json

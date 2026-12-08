@@ -1,0 +1,13 @@
+{
+  "fresh_rows": 32,
+  "stored_rows_before": 32,
+  "new": [],
+  "removed": [],
+  "changed": [],
+  "applied": {
+    "inserted": 0,
+    "updated": 0,
+    "deleted": 0
+  },
+  "stored_rows_after": 32
+}

@@ -1,0 +1,17 @@
+beautifulsoup4==4.15.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+et_xmlfile==2.0.0
+greenlet==3.5.6
+idna==3.20
+matplotlib==3.11.2
+numpy==2.5.5
+openpyxl==3.1.5
+pandas==3.1.2
+playwright==1.65.3
+python-dateutil==4.0.0
+requests==2.34.2
+soupsieve==4.1.4
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0

@@ -136,5 +136,5 @@ Screenshots below show the generated project outputs.
 - **Charts:** [dashboard](docs/gallery/dashboard.png),
   [price distribution](docs/gallery/price-distribution.png),
   [books by rating](docs/gallery/books-by-rating.png), and
-  [changes across runs](docs/gallery/run-history.png). Full data:
-  [`data/processed/books.db`](data/processed/books.db).
+  [changes across runs](docs/gallery/run-history.png). Full cleaned data:
+  [CSV](data/processed/mystery_books_clean.csv).
